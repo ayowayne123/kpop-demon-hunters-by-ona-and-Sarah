@@ -1,0 +1,29 @@
+body {
+  text-align: center;
+  font-family: Arial;
+}
+
+.game-board {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  gap: 10px;
+  justify-content: center;
+}
+
+.card {
+  background: #2196f3;
+  color: white;
+  height: 30px;
+  padding: 20px;
+  font-size: 0px;
+  cursor: pointer;
+  border-radius: 10px;
+  user-select: none;
+  text-align: center;
+}
+
+.card.flipped {
+  background: white;
+  color: black;
+  font-size: 2em;
+}
